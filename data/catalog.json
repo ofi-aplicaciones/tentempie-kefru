@@ -189,8 +189,8 @@
       "nombre": "Empanadas",
       "descripcion": "",
       "imagen_url": "",
-      "activo": "",
-      "orden": ""
+      "activo": "SI",
+      "orden": "1"
     },
     {
       "subcategoria_id": "lasaña",
@@ -198,8 +198,8 @@
       "nombre": "Lasaña",
       "descripcion": "",
       "imagen_url": "",
-      "activo": "",
-      "orden": ""
+      "activo": "SI",
+      "orden": "2"
     },
     {
       "subcategoria_id": "dulces",
@@ -207,8 +207,8 @@
       "nombre": "Bocaditos",
       "descripcion": "",
       "imagen_url": "",
-      "activo": "",
-      "orden": ""
+      "activo": "SI",
+      "orden": "3"
     },
     {
       "subcategoria_id": "temporada",
@@ -216,8 +216,8 @@
       "nombre": "Especiales de Temporada",
       "descripcion": "",
       "imagen_url": "",
-      "activo": "",
-      "orden": ""
+      "activo": "SI",
+      "orden": "4"
     },
     {
       "subcategoria_id": "kefir",
@@ -225,8 +225,8 @@
       "nombre": "Kefir",
       "descripcion": "",
       "imagen_url": "",
-      "activo": "",
-      "orden": ""
+      "activo": "SI",
+      "orden": "5"
     },
     {
       "subcategoria_id": "ghee",
@@ -270,5 +270,5 @@
       "instrucciones": ""
     }
   ],
-  "updated_at": "2026-12-04T23:09+00:00"
+  "updated_at": "2026-12-04T23:12+00:00"
 }
