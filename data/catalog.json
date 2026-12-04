@@ -321,7 +321,7 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "3"
     },
     {
       "variante_id": "empanada_c_m_h",
@@ -338,7 +338,7 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "4"
     },
     {
       "variante_id": "empanada_p_m_f",
@@ -355,7 +355,7 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "5"
     },
     {
       "variante_id": "empanada_p_m_h",
@@ -372,16 +372,16 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "6"
     },
     {
       "variante_id": "empanada_q_g_f",
       "producto_id": "empanada",
       "nombre": "Grande",
-      "tamano": "G",
+      "tamano": "Grande",
       "sabor": "Queso",
       "presentacion": "Frita",
-      "precio": "0,50",
+      "precio": "0,90",
       "cantidad_minima": "5",
       "cantidad_maxima": "",
       "stock": "",
@@ -389,16 +389,16 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "7"
     },
     {
       "variante_id": "empanada_q_g_h",
       "producto_id": "empanada",
       "nombre": "Grande",
-      "tamano": "Mediana",
+      "tamano": "Grande",
       "sabor": "Queso",
       "presentacion": "Horneada",
-      "precio": "0,50",
+      "precio": "0,90",
       "cantidad_minima": "5",
       "cantidad_maxima": "",
       "stock": "",
@@ -406,16 +406,16 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "8"
     },
     {
       "variante_id": "empanada_c_g_f",
       "producto_id": "empanada",
       "nombre": "Grande",
-      "tamano": "Mediana",
+      "tamano": "Grande",
       "sabor": "Carne",
       "presentacion": "Frita",
-      "precio": "0,50",
+      "precio": "0,90",
       "cantidad_minima": "5",
       "cantidad_maxima": "",
       "stock": "",
@@ -423,16 +423,16 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "9"
     },
     {
       "variante_id": "empanada_c_g_h",
       "producto_id": "empanada",
       "nombre": "Grande",
-      "tamano": "Mediana",
+      "tamano": "Grande",
       "sabor": "Carne",
       "presentacion": "Horneada",
-      "precio": "0,50",
+      "precio": "0,90",
       "cantidad_minima": "5",
       "cantidad_maxima": "",
       "stock": "",
@@ -440,16 +440,16 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "10"
     },
     {
       "variante_id": "empanada_p_g_f",
       "producto_id": "empanada",
       "nombre": "Grande",
-      "tamano": "Mediana",
+      "tamano": "Grande",
       "sabor": "Pollo",
       "presentacion": "Frita",
-      "precio": "0,50",
+      "precio": "0,90",
       "cantidad_minima": "5",
       "cantidad_maxima": "",
       "stock": "",
@@ -457,16 +457,16 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "11"
     },
     {
       "variante_id": "empanada_p_g_h",
       "producto_id": "empanada",
       "nombre": "Grande",
-      "tamano": "Mediana",
+      "tamano": "Grande",
       "sabor": "Pollo",
       "presentacion": "Horneada",
-      "precio": "0,50",
+      "precio": "0,90",
       "cantidad_minima": "5",
       "cantidad_maxima": "",
       "stock": "",
@@ -474,7 +474,7 @@
       "preparacion_horas": "24",
       "anticipo_porcentaje": "",
       "activo": "SI",
-      "orden": ""
+      "orden": "12"
     }
   ],
   "Promociones": [],
@@ -507,5 +507,5 @@
       "instrucciones": ""
     }
   ],
-  "updated_at": "2026-12-04T23:40+00:00"
+  "updated_at": "2026-12-04T23:42+00:00"
 }
