@@ -146,61 +146,98 @@
   ],
   "Categorias": [
     {
-      "categoria_id": "empanadas",
-      "tienda_id": "tentempie",
-      "nombre": "Empanadas",
-      "descripcion": "",
-      "imagen_url": "",
-      "activo": "SI",
-      "orden": "1"
-    },
-    {
-      "categoria_id": "lasaña",
-      "tienda_id": "tentempie",
-      "nombre": "Lasaña",
-      "descripcion": "",
-      "imagen_url": "",
-      "activo": "SI",
-      "orden": "2"
-    },
-    {
       "categoria_id": "bocaditos",
       "tienda_id": "tentempie",
       "nombre": "Bocaditos",
       "descripcion": "",
       "imagen_url": "",
       "activo": "SI",
+      "orden": "1"
+    },
+    {
+      "categoria_id": "especiales",
+      "tienda_id": "tentempie",
+      "nombre": "Especiales",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
+      "orden": "2"
+    },
+    {
+      "categoria_id": "bebidas",
+      "tienda_id": "tentempie",
+      "nombre": "Bebidas",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
       "orden": "3"
     },
     {
-      "categoria_id": "temporada",
+      "categoria_id": "saludables",
       "tienda_id": "tentempie",
-      "nombre": "Especiales de Temporada",
+      "nombre": "Saludables",
       "descripcion": "",
       "imagen_url": "",
       "activo": "SI",
       "orden": "4"
+    }
+  ],
+  "Subcategorias": [
+    {
+      "subcategoria_id": "empanadas",
+      "categoria_id": "bocaditos",
+      "nombre": "Empanadas",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "",
+      "orden": ""
     },
     {
-      "categoria_id": "kefir",
-      "tienda_id": "kefru",
+      "subcategoria_id": "lasaña",
+      "categoria_id": "especiales",
+      "nombre": "Lasaña",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "",
+      "orden": ""
+    },
+    {
+      "subcategoria_id": "dulces",
+      "categoria_id": "bocaditos",
+      "nombre": "Bocaditos",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "",
+      "orden": ""
+    },
+    {
+      "subcategoria_id": "temporada",
+      "categoria_id": "especiales",
+      "nombre": "Especiales de Temporada",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "",
+      "orden": ""
+    },
+    {
+      "subcategoria_id": "kefir",
+      "categoria_id": "bebidas",
       "nombre": "Kefir",
       "descripcion": "",
       "imagen_url": "",
-      "activo": "SI",
-      "orden": "5"
+      "activo": "",
+      "orden": ""
     },
     {
-      "categoria_id": "ghee",
-      "tienda_id": "kefru",
+      "subcategoria_id": "ghee",
+      "categoria_id": "saludables",
       "nombre": "Ghee",
       "descripcion": "",
       "imagen_url": "",
-      "activo": "SI",
-      "orden": "6"
+      "activo": "",
+      "orden": ""
     }
   ],
-  "Subcategorias": [],
   "Productos": [],
   "Variantes": [],
   "Promociones": [],
@@ -233,5 +270,5 @@
       "instrucciones": ""
     }
   ],
-  "updated_at": "2026-12-04T22:40+00:00"
+  "updated_at": "2026-12-04T23:09+00:00"
 }
