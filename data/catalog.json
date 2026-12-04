@@ -1,0 +1,182 @@
+{
+  "Configuracion": [
+    {
+      "clave": "nombre_app",
+      "valor": "Tentempié & Kefrü",
+      "descripcion": "Nombre provisional"
+    },
+    {
+      "clave": "version",
+      "valor": "Beta 0.1",
+      "descripcion": "Versión objetivo, aún no desplegada"
+    },
+    {
+      "clave": "moneda",
+      "valor": "USD",
+      "descripcion": "Moneda"
+    },
+    {
+      "clave": "zona_horaria",
+      "valor": "America/Guayaquil",
+      "descripcion": "Zona horaria"
+    },
+    {
+      "clave": "whatsapp_global",
+      "valor": "",
+      "descripcion": "Número internacional sin +"
+    },
+    {
+      "clave": "logo_url",
+      "valor": "",
+      "descripcion": "URL HTTPS estable"
+    },
+    {
+      "clave": "color_primario",
+      "valor": "#464239",
+      "descripcion": "Provisional"
+    },
+    {
+      "clave": "color_fondo",
+      "valor": "#F8F5EE",
+      "descripcion": "Provisional"
+    },
+    {
+      "clave": "eslogan",
+      "valor": "",
+      "descripcion": "Texto opcional"
+    },
+    {
+      "clave": "tarifa_entrega",
+      "valor": "",
+      "descripcion": "USD; pendiente"
+    },
+    {
+      "clave": "minimo_envio_gratis",
+      "valor": "",
+      "descripcion": "USD; pendiente"
+    },
+    {
+      "clave": "umbral_anticipo",
+      "valor": "",
+      "descripcion": "USD; pendiente"
+    },
+    {
+      "clave": "anticipo_porcentaje",
+      "valor": "",
+      "descripcion": "0 a 100; pendiente"
+    },
+    {
+      "clave": "direccion_retiro",
+      "valor": "",
+      "descripcion": "Dirección del local"
+    },
+    {
+      "clave": "retiro_maps_url",
+      "valor": "",
+      "descripcion": "Enlace público"
+    },
+    {
+      "clave": "transferencia_despues_confirmar",
+      "valor": "SI",
+      "descripcion": "Regla aprobada"
+    },
+    {
+      "clave": "compra_invitado",
+      "valor": "SI",
+      "descripcion": "Regla aprobada"
+    },
+    {
+      "clave": "carrito_persistente",
+      "valor": "SI",
+      "descripcion": "Regla aprobada"
+    },
+    {
+      "clave": "favoritos",
+      "valor": "SI",
+      "descripcion": "Regla aprobada"
+    },
+    {
+      "clave": "catalogo_offline",
+      "valor": "SI",
+      "descripcion": "Regla aprobada"
+    },
+    {
+      "clave": "pwa",
+      "valor": "SI",
+      "descripcion": "Regla aprobada"
+    },
+    {
+      "clave": "aviso_privacidad_url",
+      "valor": "",
+      "descripcion": "Antes de publicar"
+    },
+    {
+      "clave": "condiciones_compra_url",
+      "valor": "",
+      "descripcion": "Antes de publicar"
+    }
+  ],
+  "Tiendas": [
+    {
+      "tienda_id": "tentempie",
+      "nombre": "Tentempié",
+      "descripcion": "",
+      "logo_url": "",
+      "portada_url": "",
+      "color_primario": "",
+      "color_secundario": "",
+      "whatsapp": "",
+      "activo": "SI",
+      "orden": "1",
+      "destacado": "SI"
+    },
+    {
+      "tienda_id": "kefru",
+      "nombre": "Kefrü",
+      "descripcion": "",
+      "logo_url": "",
+      "portada_url": "",
+      "color_primario": "",
+      "color_secundario": "",
+      "whatsapp": "",
+      "activo": "SI",
+      "orden": "2",
+      "destacado": "SI"
+    }
+  ],
+  "Categorias": [],
+  "Subcategorias": [],
+  "Productos": [],
+  "Variantes": [],
+  "Promociones": [],
+  "Combos": [],
+  "Detalle_combos": [],
+  "Banners": [],
+  "Zonas_entrega": [
+    {
+      "zona_id": "riobamba",
+      "localidad": "Riobamba",
+      "descripcion": "",
+      "activo": "SI",
+      "tarifa_entrega": "",
+      "minimo_envio_gratis": ""
+    }
+  ],
+  "Horarios": [],
+  "Fechas_bloqueadas": [],
+  "Metodos_pago": [
+    {
+      "metodo_id": "transferencia",
+      "nombre": "Transferencia bancaria",
+      "activo": "SI",
+      "instrucciones": "Pagar después de confirmar el pedido"
+    },
+    {
+      "metodo_id": "efectivo",
+      "nombre": "Efectivo contra entrega",
+      "activo": "SI",
+      "instrucciones": ""
+    }
+  ],
+  "updated_at": "2026-12-04T21:45+00:00"
+}
