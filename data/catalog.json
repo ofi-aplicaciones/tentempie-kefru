@@ -120,12 +120,12 @@
     {
       "tienda_id": "tentempie",
       "nombre": "Tentempié",
-      "descripcion": "",
-      "logo_url": "",
-      "portada_url": "",
+      "descripcion": "Snakea feliz",
+      "logo_url": "https://scontent.fltx1-1.fna.fbcdn.net/v/t39.30808-6/662686244_26773722528889721_4853712899824639538_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=qvmvJMBYpBkQ7kNvwF4qMyw&_nc_oc=Adp6uHhl0EGQ3BQoCiypN3smTZXaOFie9qJn6DZqSmwG6-CDz8bsfL-ZlHuTpRY-k8MnoMpEqIc7M6KtLhXjeiUY&_nc_zt=23&_nc_ht=scontent.fltx1-1.fna&_nc_gid=sB31vhLKFHn2bRkC5xmp3Q&_nc_ss=7b3a8&oh=00_AQW_4IYRIGNd5EE5ApuD2P4g_HUBKptLUc5ZpFs3VaWHvg&oe=6B192BDE",
+      "portada_url": "https://scontent.fltx1-1.fna.fbcdn.net/v/t39.30808-6/662942519_122095481150809718_5611117013397343131_n.jpg?stp=dst-jpg_tt6&cstp=mx1640x624&ctp=s1640x624&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=pwgOOfkZCR0Q7kNvwGl6f2n&_nc_oc=AdrVsDOF3g4Xb5rKqdUjKKo74sZu9R76JWfH01wUFXufTPG-SFbGOJQFGZgClebZDpfIWa7Q1eJ0kBgTw0hCHVfo&_nc_zt=23&_nc_ht=scontent.fltx1-1.fna&_nc_gid=Aa_hwNlkWp_YxadHwafogQ&_nc_ss=7b3a8&oh=00_AQWxfOZ8dk7GRa41wNMyeF2VX9R8E1JYzvvK4mdXxNLkww&oe=6B1915B4",
       "color_primario": "",
       "color_secundario": "",
-      "whatsapp": "",
+      "whatsapp": "593992830839",
       "activo": "SI",
       "orden": "1",
       "destacado": "SI"
@@ -133,18 +133,73 @@
     {
       "tienda_id": "kefru",
       "nombre": "Kefrü",
-      "descripcion": "",
-      "logo_url": "",
-      "portada_url": "",
+      "descripcion": "Vive good",
+      "logo_url": "https://scontent.fltx1-1.fna.fbcdn.net/v/t39.30808-6/834439310_29004920252436593_3992125007352641531_n.jpg?stp=dst-jpg_tt6&cstp=mx1082x1082&ctp=s1082x1082&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=2rFvWaqrGsIQ7kNvwGBQ05x&_nc_oc=AdrbHtmoPv_lIYkKo9HKcJFiskmzM6FEhE9n6-ODs80loc6lNmcD2x7pnhacOdDnt8QJxk-RJHjmLLpWMYwVMOem&_nc_zt=23&_nc_ht=scontent.fltx1-1.fna&_nc_gid=LN0cIaW4gpY3OhT2k-EEHQ&_nc_ss=7b3a8&oh=00_AQVVD8AgPim33h6LYlK_RweuZx_uHW5lvgV6a0opdh4sbQ&oe=6B1905AC",
+      "portada_url": "https://scontent.fltx1-1.fna.fbcdn.net/v/t39.30808-6/831726568_122106937893488312_3667941316516687725_n.png?stp=dst-png&cstp=mx1640x624&ctp=s1640x624&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=27B5mBm6puQQ7kNvwEcfHBl&_nc_oc=Adq09ANdICV54svmRx-2HPaHzFBFf51GWL_TsNxScCMn6MtSBVRqQ_DQaLAHmXHUKDgalF-nb2j5S8tGf_69bO0-&_nc_zt=23&_nc_ht=scontent.fltx1-1.fna&_nc_gid=dB8g5XqcrJUKSRm5UN7WAw&_nc_ss=7b3a8&oh=00_AQVlK82zwmoWCxKzqNxmvBy6CqDP9ZKO5xjdst4YqF8U7g&oe=6B191CB0",
       "color_primario": "",
       "color_secundario": "",
-      "whatsapp": "",
+      "whatsapp": "593992830839",
       "activo": "SI",
       "orden": "2",
       "destacado": "SI"
     }
   ],
-  "Categorias": [],
+  "Categorias": [
+    {
+      "categoria_id": "empanadas",
+      "tienda_id": "tentempie",
+      "nombre": "Empanadas",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
+      "orden": "1"
+    },
+    {
+      "categoria_id": "lasaña",
+      "tienda_id": "tentempie",
+      "nombre": "Lasaña",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
+      "orden": "2"
+    },
+    {
+      "categoria_id": "bocaditos",
+      "tienda_id": "tentempie",
+      "nombre": "Bocaditos",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
+      "orden": "3"
+    },
+    {
+      "categoria_id": "temporada",
+      "tienda_id": "tentempie",
+      "nombre": "Especiales de Temporada",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
+      "orden": "4"
+    },
+    {
+      "categoria_id": "kefir",
+      "tienda_id": "kefru",
+      "nombre": "Kefir",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
+      "orden": "5"
+    },
+    {
+      "categoria_id": "ghee",
+      "tienda_id": "kefru",
+      "nombre": "Ghee",
+      "descripcion": "",
+      "imagen_url": "",
+      "activo": "SI",
+      "orden": "6"
+    }
+  ],
   "Subcategorias": [],
   "Productos": [],
   "Variantes": [],
@@ -178,5 +233,5 @@
       "instrucciones": ""
     }
   ],
-  "updated_at": "2026-12-04T21:45+00:00"
+  "updated_at": "2026-12-04T22:30+00:00"
 }
