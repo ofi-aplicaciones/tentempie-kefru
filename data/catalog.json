@@ -1018,7 +1018,170 @@
       "minimo_envio_gratis": "15,00"
     }
   ],
-  "Horarios": [],
+  "Horarios": [
+    {
+      "horario_id": "hor_1_1",
+      "dia_semana": "LUNES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "9:00",
+      "hora_fin": "12:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_1_2",
+      "dia_semana": "LUNES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "12:00",
+      "hora_fin": "15:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_1_3",
+      "dia_semana": "LUNES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "15:00",
+      "hora_fin": "18:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_2_1",
+      "dia_semana": "MARTES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "9:00",
+      "hora_fin": "12:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_2_2",
+      "dia_semana": "MARTES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "12:00",
+      "hora_fin": "15:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_2_3",
+      "dia_semana": "MARTES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "15:00",
+      "hora_fin": "18:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_3_1",
+      "dia_semana": "MIERCOLES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "9:00",
+      "hora_fin": "12:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_3_2",
+      "dia_semana": "MIERCOLES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "12:00",
+      "hora_fin": "15:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_3_3",
+      "dia_semana": "MIERCOLES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "15:00",
+      "hora_fin": "18:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_4_1",
+      "dia_semana": "JUEVES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "9:00",
+      "hora_fin": "12:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_4_2",
+      "dia_semana": "JUEVES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "12:00",
+      "hora_fin": "15:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_4_3",
+      "dia_semana": "JUEVES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "15:00",
+      "hora_fin": "18:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_5_1",
+      "dia_semana": "VIERNES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "9:00",
+      "hora_fin": "12:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_5_2",
+      "dia_semana": "VIERNES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "12:00",
+      "hora_fin": "15:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_5_3",
+      "dia_semana": "VIERNES",
+      "modalidad": "AMBOS",
+      "hora_inicio": "15:00",
+      "hora_fin": "18:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_6_1",
+      "dia_semana": "SABADO",
+      "modalidad": "AMBOS",
+      "hora_inicio": "9:00",
+      "hora_fin": "12:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_6_2",
+      "dia_semana": "SABADO",
+      "modalidad": "AMBOS",
+      "hora_inicio": "12:00",
+      "hora_fin": "15:00",
+      "capacidad": "5",
+      "activo": "SI"
+    },
+    {
+      "horario_id": "hor_6_3",
+      "dia_semana": "SABADO",
+      "modalidad": "AMBOS",
+      "hora_inicio": "15:00",
+      "hora_fin": "18:00",
+      "capacidad": "5",
+      "activo": "SI"
+    }
+  ],
   "Fechas_bloqueadas": [],
   "Metodos_pago": [
     {
@@ -1034,5 +1197,5 @@
       "instrucciones": ""
     }
   ],
-  "updated_at": "2026-12-07T22:45+00:00"
+  "updated_at": "2026-12-07T23:09+00:00"
 }
