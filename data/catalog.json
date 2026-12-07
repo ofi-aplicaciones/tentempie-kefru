@@ -794,9 +794,219 @@
       "orden": "27"
     }
   ],
-  "Promociones": [],
-  "Combos": [],
-  "Detalle_combos": [],
+  "Promociones": [
+    {
+      "promocion_id": "promo_000",
+      "nombre": "Primera compra",
+      "tipo": "CANTIDAD",
+      "tienda_id": "tentempie",
+      "variante_id": "cantidad",
+      "valor": "4,5",
+      "cantidad_compra": "5",
+      "cantidad_beneficio": "1",
+      "codigo_cupon": "",
+      "minimo_compra": "",
+      "fecha_inicio": "2026-12-08",
+      "fecha_fin": "2026-12-28",
+      "acumulable": "NO",
+      "imagen_url": "",
+      "activo": "SI"
+    },
+    {
+      "promocion_id": "promo_001",
+      "nombre": "10% de descuento en Tentempié",
+      "tipo": "PORCENTAJE",
+      "tienda_id": "tentempie",
+      "variante_id": "",
+      "valor": "10",
+      "cantidad_compra": "",
+      "cantidad_beneficio": "",
+      "codigo_cupon": "",
+      "minimo_compra": "",
+      "fecha_inicio": "07/12/2026",
+      "fecha_fin": "31/12/2026",
+      "acumulable": "NO",
+      "imagen_url": "",
+      "activo": "SI"
+    },
+    {
+      "promocion_id": "promo_002",
+      "nombre": "Oferta especial de lasaña",
+      "tipo": "PRECIO_FIJO",
+      "tienda_id": "tentempie",
+      "variante_id": "lasaña_c_g",
+      "valor": "8",
+      "cantidad_compra": "",
+      "cantidad_beneficio": "",
+      "codigo_cupon": "",
+      "minimo_compra": "",
+      "fecha_inicio": "07/12/2026",
+      "fecha_fin": "31/12/2026",
+      "acumulable": "NO",
+      "imagen_url": "",
+      "activo": "SI"
+    },
+    {
+      "promocion_id": "promo_003",
+      "nombre": "Lleva 3 kéfir y paga 2",
+      "tipo": "CANTIDAD",
+      "tienda_id": "kefru",
+      "variante_id": "kefir_n_500",
+      "valor": "",
+      "cantidad_compra": "2",
+      "cantidad_beneficio": "1",
+      "codigo_cupon": "",
+      "minimo_compra": "",
+      "fecha_inicio": "07/12/2026",
+      "fecha_fin": "31/12/2026",
+      "acumulable": "NO",
+      "imagen_url": "",
+      "activo": "SI"
+    },
+    {
+      "promocion_id": "promo_004",
+      "nombre": "Descuento de bienvenida",
+      "tipo": "CUPON",
+      "tienda_id": "",
+      "variante_id": "",
+      "valor": "3",
+      "cantidad_compra": "",
+      "cantidad_beneficio": "",
+      "codigo_cupon": "BIENVENIDA3",
+      "minimo_compra": "20",
+      "fecha_inicio": "07/12/2026",
+      "fecha_fin": "31/12/2026",
+      "acumulable": "NO",
+      "imagen_url": "",
+      "activo": "SI"
+    },
+    {
+      "promocion_id": "promo_005",
+      "nombre": "Entrega gratis por Navidad",
+      "tipo": "ENVIO_GRATIS",
+      "tienda_id": "",
+      "variante_id": "",
+      "valor": "",
+      "cantidad_compra": "",
+      "cantidad_beneficio": "",
+      "codigo_cupon": "",
+      "minimo_compra": "15",
+      "fecha_inicio": "15/12/2026",
+      "fecha_fin": "25/12/2026",
+      "acumulable": "NO",
+      "imagen_url": "",
+      "activo": "SI"
+    }
+  ],
+  "Combos": [
+    {
+      "combo_id": "combo_001",
+      "nombre": "Tentempié & Kefrü",
+      "descripcion": "5 empanadas medianas de queso y 2 botellas de kéfir de 300 ml",
+      "precio": "5,00",
+      "imagen_url": "",
+      "fecha_inicio": "",
+      "fecha_fin": "",
+      "activo": "SI"
+    },
+    {
+      "combo_id": "combo_002",
+      "nombre": "Almuerzo familiar",
+      "descripcion": "1 lasaña grande de carne y 2 botellas de kéfir de 500 ml",
+      "precio": "12,50",
+      "imagen_url": "",
+      "fecha_inicio": "",
+      "fecha_fin": "",
+      "activo": "SI"
+    },
+    {
+      "combo_id": "combo_003",
+      "nombre": "Bocaditos variados",
+      "descripcion": "30 empanadas pequeñas: queso, carne y pollo",
+      "precio": "6,75",
+      "imagen_url": "",
+      "fecha_inicio": "",
+      "fecha_fin": "",
+      "activo": "SI"
+    },
+    {
+      "combo_id": "combo_004",
+      "nombre": "Pack Kefrü",
+      "descripcion": "3 botellas de kéfir natural de 1000 ml",
+      "precio": "9,50",
+      "imagen_url": "",
+      "fecha_inicio": "",
+      "fecha_fin": "",
+      "activo": "SI"
+    },
+    {
+      "combo_id": "combo_005",
+      "nombre": "Reunión familiar",
+      "descripcion": "1 lasaña familiar de pollo, 10 empanadas pequeñas de queso y 2 botellas de kéfir de 1000 ml",
+      "precio": "22,00",
+      "imagen_url": "",
+      "fecha_inicio": "",
+      "fecha_fin": "",
+      "activo": "SI"
+    }
+  ],
+  "Detalle_combos": [
+    {
+      "combo_id": "combo_001",
+      "variante_id": "empanada_q_m_f",
+      "cantidad": "5"
+    },
+    {
+      "combo_id": "combo_001",
+      "variante_id": "kefir_n_300",
+      "cantidad": "2"
+    },
+    {
+      "combo_id": "combo_002",
+      "variante_id": "lasaña_c_g",
+      "cantidad": "1"
+    },
+    {
+      "combo_id": "combo_002",
+      "variante_id": "kefir_n_500",
+      "cantidad": "2"
+    },
+    {
+      "combo_id": "combo_003",
+      "variante_id": "empanada_q_p_f",
+      "cantidad": "10"
+    },
+    {
+      "combo_id": "combo_003",
+      "variante_id": "empanada_c_p_f",
+      "cantidad": "10"
+    },
+    {
+      "combo_id": "combo_003",
+      "variante_id": "empanada_p_p_f",
+      "cantidad": "10"
+    },
+    {
+      "combo_id": "combo_004",
+      "variante_id": "kefir_n_1000",
+      "cantidad": "3"
+    },
+    {
+      "combo_id": "combo_005",
+      "variante_id": "lasaña_p_f",
+      "cantidad": "1"
+    },
+    {
+      "combo_id": "combo_005",
+      "variante_id": "empanada_q_p_f",
+      "cantidad": "10"
+    },
+    {
+      "combo_id": "combo_005",
+      "variante_id": "kefir_n_1000",
+      "cantidad": "2"
+    }
+  ],
   "Banners": [],
   "Zonas_entrega": [
     {
@@ -804,8 +1014,8 @@
       "localidad": "Riobamba",
       "descripcion": "",
       "activo": "SI",
-      "tarifa_entrega": "",
-      "minimo_envio_gratis": ""
+      "tarifa_entrega": "1,50",
+      "minimo_envio_gratis": "15,00"
     }
   ],
   "Horarios": [],
@@ -824,5 +1034,5 @@
       "instrucciones": ""
     }
   ],
-  "updated_at": "2026-12-07T21:41+00:00"
+  "updated_at": "2026-12-07T22:45+00:00"
 }
