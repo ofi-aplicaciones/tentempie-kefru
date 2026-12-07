@@ -1182,7 +1182,20 @@
       "activo": "SI"
     }
   ],
-  "Fechas_bloqueadas": [],
+  "Fechas_bloqueadas": [
+    {
+      "fecha": "25/12/2026",
+      "modalidad": "AMBOS",
+      "motivo": "Navidad",
+      "activo": "SI"
+    },
+    {
+      "fecha": "01/01/2027",
+      "modalidad": "AMBOS",
+      "motivo": "Año Nuevo",
+      "activo": "SI"
+    }
+  ],
   "Metodos_pago": [
     {
       "metodo_id": "transferencia",
@@ -1197,5 +1210,5 @@
       "instrucciones": ""
     }
   ],
-  "updated_at": "2026-12-07T23:09+00:00"
+  "updated_at": "2026-12-07T23:14+00:00"
 }
